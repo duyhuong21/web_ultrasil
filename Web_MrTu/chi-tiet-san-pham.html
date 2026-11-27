@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keo Silicone UltraSil A500 | Giá tại kho — UltraSil</title>
+  <meta name="description" content="Keo Silicone UltraSil A500 lưu hóa trung tính, nhiều màu: trắng, đen, xám, nâu, vân gỗ, trong suốt. Giá tại kho đã bao gồm thuế giá trị gia tăng, quy cách 24 chai/thùng.">
+  <meta property="og:title" content="Keo Silicone UltraSil A500 — UltraSil">
+  <meta property="og:type" content="product">
+  <meta name="theme-color" content="#162A4C">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body data-page="products" class="bg-white font-sans text-slate-600 antialiased">
+
+  <div data-component="header"></div>
+
+  <main id="main">
+
+    <!-- 1. ĐƯỜNG DẪN -->
+    <div class="border-b border-slate-200 bg-surface">
+      <div class="container py-3.5">
+        <nav id="breadcrumb" aria-label="Đường dẫn" class="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1 text-sm text-slate-500">
+          <a href="index.html">Trang chủ</a> › <a href="san-pham.html">Sản phẩm</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- 2. ẢNH + THÔNG TIN ĐẶT HÀNG -->
+    <section class="py-8 lg:py-14">
+      <div class="container grid gap-10 lg:grid-cols-2 lg:gap-14">
+        <div id="gallery" class="lg:sticky lg:top-28 lg:self-start"></div>
+        <div id="info"></div>
+      </div>
+      <noscript>
+        <div class="container"><p class="rounded-xl bg-surface p-6 text-center">Vui lòng bật JavaScript để xem thông tin sản phẩm, hoặc gọi hotline để được tư vấn.</p></div>
+      </noscript>
+    </section>
+
+    <!-- 3. TABS KỸ THUẬT -->
+    <section id="thong-tin-ky-thuat" class="scroll-mt-24 bg-surface py-14 lg:py-20">
+      <div class="container">
+        <div id="techTabs" role="tablist" aria-label="Thông tin kỹ thuật" class="no-scrollbar -mx-4 flex gap-1 overflow-x-auto border-b border-slate-200 px-4 sm:mx-0 sm:px-0">
+          <button type="button" role="tab" id="btn-dac-tinh" data-tech-tab="tab-dac-tinh" aria-controls="tab-dac-tinh" class="tech-tab">Đặc tính & Ứng dụng</button>
+          <button type="button" role="tab" id="btn-thong-so" data-tech-tab="tab-thong-so" aria-controls="tab-thong-so" class="tech-tab">Thông số kỹ thuật</button>
+          <button type="button" role="tab" id="btn-huong-dan" data-tech-tab="tab-huong-dan" aria-controls="tab-huong-dan" class="tech-tab">Hướng dẫn thi công & Bảo quản</button>
+        </div>
+        <div class="pt-8 lg:pt-10">
+          <div id="tab-dac-tinh" role="tabpanel" aria-labelledby="btn-dac-tinh" data-tech-panel tabindex="0"></div>
+          <div id="tab-thong-so" role="tabpanel" aria-labelledby="btn-thong-so" data-tech-panel tabindex="0" hidden></div>
+          <div id="tab-huong-dan" role="tabpanel" aria-labelledby="btn-huong-dan" data-tech-panel tabindex="0" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SẢN PHẨM LIÊN QUAN -->
+    <section class="py-16 lg:py-20">
+      <div class="container">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p class="flex items-center gap-3 text-sm font-bold uppercase tracking-[.18em] text-brand-red"><span class="h-0.5 w-8 bg-brand-red"></span>Gợi ý cho bạn</p>
+            <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-navy">Sản phẩm liên quan</h2>
+          </div>
+          <a href="san-pham.html#bang-gia" class="group inline-flex items-center gap-2 font-semibold text-navy hover:text-brand-red">
+            Xem bảng giá đầy đủ <i data-icon="arrow" class="h-5 w-5 transition-transform group-hover:translate-x-1"></i>
+          </a>
+        </div>
+        <div id="relatedGrid" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <div data-component="footer"></div>
+
+  <!-- Thông báo nhỏ khi sao chép đơn hàng -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 z-[70] max-w-[90vw] -translate-x-1/2 rounded-full bg-navy px-5 py-3 text-center text-sm font-semibold text-white shadow-2xl"></div>
+
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/chi-tiet.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

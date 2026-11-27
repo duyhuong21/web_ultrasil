@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ứng dụng & Tin tức | Giải pháp thi công keo cho nhôm kính, nội thất, chống thấm, chít mạch — UltraSil</title>
+  <meta name="description" content="Giải pháp chọn keo theo từng hạng mục: cửa nhôm kính, nội thất gỗ/nhựa, chống thấm ngoại thất, chít mạch gạch. Bài viết hướng dẫn chọn keo và thi công đúng chuẩn cho thợ.">
+  <meta property="og:title" content="Ứng dụng & Tin tức — UltraSil">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#162A4C">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body data-page="news" class="bg-white font-sans text-slate-600 antialiased">
+
+  <div data-component="header"></div>
+
+  <main id="main">
+
+    <!-- =====================================================
+         TIÊU ĐỀ TRANG
+         ===================================================== -->
+    <section class="relative isolate overflow-hidden bg-navy-900 text-white">
+      <!-- THAY ẢNH THẬT: ảnh công trình đang thi công (1920×700) -->
+      <img src="https://picsum.photos/seed/ultrasil-ung-dung-hero/1920/700?grayscale" alt="" aria-hidden="true" class="absolute inset-0 -z-20 h-full w-full object-cover opacity-20">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-r from-navy-950 via-navy-900/95 to-navy-800/60"></div>
+      <div class="hero-grid absolute inset-0 -z-10 opacity-[.07]"></div>
+      <div class="absolute -right-24 top-0 -z-10 h-80 w-80 rounded-full bg-brand-orange/20 blur-3xl"></div>
+      <div class="container py-14 lg:py-20">
+        <nav aria-label="Đường dẫn" class="flex items-center gap-2 text-sm text-white/60">
+          <a href="index.html" class="hover:text-white">Trang chủ</a>
+          <i data-icon="chevronRight" class="h-4 w-4"></i>
+          <span class="text-brand-orange">Ứng dụng & Tin tức</span>
+        </nav>
+        <h1 class="mt-4 max-w-3xl text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:text-5xl">Giải pháp thi công theo từng hạng mục</h1>
+        <p class="mt-4 max-w-2xl leading-relaxed text-white/75">Chọn đúng loại keo cho đúng vị trí là bước đầu tiên để công trình bền đẹp. Tham khảo giải pháp UltraSil khuyên dùng và kinh nghiệm thi công dành cho thợ.</p>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href="#giai-phap" class="inline-flex items-center justify-center gap-2 rounded-full bg-brand-red px-6 py-3.5 font-semibold shadow-cta hover:bg-brand-dark">Xem giải pháp <i data-icon="arrow" class="h-4 w-4"></i></a>
+          <a href="#bai-viet" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/30 px-6 py-3.5 font-semibold hover:bg-white hover:text-navy">Bài viết cho thợ</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Thanh chuyển nhanh giữa các hạng mục -->
+    <div class="sticky top-[68px] z-30 border-b border-slate-200 bg-white/95 backdrop-blur lg:top-20">
+      <div class="container">
+        <nav aria-label="Chuyển nhanh hạng mục" class="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 py-3 sm:mx-0 sm:px-0">
+          <a href="#nhom-kinh" data-jump class="jump-link">01 · Cửa nhôm kính</a>
+          <a href="#noi-that" data-jump class="jump-link">02 · Nội thất gỗ/nhựa</a>
+          <a href="#ngoai-that" data-jump class="jump-link">03 · Chống thấm ngoại thất</a>
+          <a href="#chit-mach" data-jump class="jump-link">04 · Chít mạch gạch</a>
+          <a href="#bai-viet" data-jump class="jump-link">Bài viết hướng dẫn</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- =====================================================
+         1. GIẢI PHÁP THEO HẠNG MỤC
+         Mỗi khối: ảnh + nhu cầu + sản phẩm khuyên dùng (lấy từ products.js) + lưu ý
+         ===================================================== -->
+    <div id="giai-phap" class="scroll-mt-40">
+
+      <!-- 01. CỬA NHÔM KÍNH -->
+      <section id="nhom-kinh" class="solution scroll-mt-40 py-16 lg:py-24">
+        <div class="container grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:gap-16">
+          <div class="reveal relative lg:sticky lg:top-44">
+            <!-- THAY ẢNH THẬT: ảnh thi công keo cho cửa nhôm kính -->
+            <img src="https://picsum.photos/seed/ultrasil-sol-glass/900/700" alt="Thi công keo cho cửa nhôm kính (ảnh minh họa)" loading="lazy" class="aspect-[9/7] w-full rounded-3xl object-cover shadow-card">
+            <span class="absolute left-5 top-5 rounded-full bg-white/95 px-4 py-1.5 text-sm font-extrabold text-navy shadow">01 · Cửa nhôm kính</span>
+          </div>
+          <div>
+            <p class="reveal text-sm font-bold uppercase tracking-[.18em] text-brand-red">Hạng mục 01</p>
+            <h2 class="reveal mt-2 text-3xl font-extrabold tracking-tight text-navy sm:text-4xl">Cửa nhôm kính, vách kính</h2>
+            <p class="reveal mt-4 leading-relaxed">Mối nối giữa kính và khung nhôm chịu nắng, mưa và giãn nở nhiệt liên tục. Keo cần bám chắc trên kính, nhôm, không gây ăn mòn khung và giữ màu đồng bộ với khung cửa.</p>
+            <div class="reveal mt-6 rounded-2xl bg-surface p-5">
+              <p class="text-sm font-bold text-navy">Yêu cầu kỹ thuật</p>
+              <ul class="mt-3 grid gap-2 text-sm sm:grid-cols-2">
+                <li class="flex gap-2"><i data-icon="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-red"></i>Lưu hóa trung tính, không ăn mòn nhôm</li>
+                <li class="flex gap-2"><i data-icon="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-red"></i>Bám dính tốt trên kính và nhôm</li>
+                <li class="flex gap-2"><i data-icon="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-red"></i>Chịu thời tiết, tia cực tím</li>
+                <li class="flex gap-2"><i data-icon="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-red"></i>Đủ màu theo khung: trắng, đen, xám, nâu, vân gỗ</li>
+              </ul>
+            </div>
+            <p class="reveal mt-7 text-sm font-bold uppercase tracking-wider text-slate-400">Sản phẩm khuyên dùng</p>
+            <div class="reveal mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2" data-recommend="a500,a500-trong-suot,a300,sung-silicone"></div>
+            <div class="reveal mt-6 flex gap-3 rounded-2xl border-l-4 border-brand-orange bg-brand-orange/5 p-4 text-sm">
+              <i data-icon="wrench" class="mt-0.5 h-5 w-5 shrink-0 text-brand-orange"></i>
+              <p><strong class="text-navy">Lưu ý cho thợ:</strong> lau sạch kính và khung bằng cồn, dán băng keo giấy hai mép để đường keo thẳng. Với kính kết cấu chịu lực cần dùng keo kết cấu chuyên dụng.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02. NỘI THẤT GỖ / NHỰA -->
+      <section id="noi-that" class="solution scroll-mt-40 bg-surface py-16 lg:py-24">
+        <div class="container grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:gap-16">
+          <div class="reveal relative lg:order-2 lg:sticky lg:top-44">
+            <!-- THAY ẢNH THẬT: ảnh thi công nội thất gỗ, tấm nhựa ốp tường -->
+            <img src="https://picsum.photos/seed/ultrasil-sol-interior/900/700" alt="Thi công keo cho nội thất gỗ, nhựa (ảnh minh họa)" loading="lazy" class="aspect-[9/7] w-full rounded-3xl object-cover shadow-card">
+            <span class="absolute left-5 top-5 rounded-full bg-white/95 px-4 py-1.5 text-sm font-extrabold text-navy shadow">02 · Nội thất gỗ/nhựa</span>
+          </div>
+          <div class="lg:order-1">
+            <p class="reveal text-sm font-bold uppercase tracking-[.18em] text-brand-red">Hạng mục 02</p>
+            <h2 class="reveal mt-2 text-3xl font-extrabold tracking-tight text-navy sm:text-4xl">Nội thất gỗ, tấm nhựa ốp</h2>
+            <p class="reveal mt-4 leading-relaxed">Dán tấm nhựa ốp tường, nẹp chỉ, phào, len chân tường, mặt gỗ và tấm trang trí mà không cần khoan đinh vít — bề mặt sạch đẹp, thi công nhanh. Các khe tiếp giáp được hoàn thiện bằng keo Silicone cùng màu.</p>
+            <div class="reveal mt-6 rounded-2xl bg-white p-5 ring-1 ring-slate-200/70">
+              <p class="text-sm font-bold text-navy">Yêu cầu kỹ thuật</p>
+              <ul class="mt-3 grid gap-2 text-sm sm:grid-cols-2">
+                <li class="flex gap-2"><i data-icon="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-red"></i>Lực dán chắc, không trượt khi lắp</li>
+                <li class="flex gap-2"><i data-icon="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-red"></i>Dán được gỗ, nhựa, đá, kim loại</li>
+                <li class="flex gap-2"><i data-icon="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-red"></i>Màu keo không lộ khi hoàn thiện</li>
+                <li class="flex gap-2"><i data-icon="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-red"></i>Trám khe đồng màu vân gỗ, nâu, trắng</li>
+              </ul>
+            </div>
+            <p class="reveal mt-7 text-sm font-bold uppercase tracking-wider text-slate-400">Sản phẩm khuyên dùng</p>
+            <div class="reveal mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2" data-recommend="bond-a2,bond-b2,a500,sung-silicone"></div>
+            <div class="reveal mt-6 flex gap-3 rounded-2xl border-l-4 border-brand-orange bg-brand-orange/5 p-4 text-sm">
+              <i data-icon="wrench" class="mt-0.5 h-5 w-5 shrink-0 text-brand-orange"></i>
+              <p><strong class="text-navy">Lưu ý cho thợ:</strong> bôi keo dạng chấm hoặc đường dọc, không bôi kín toàn bộ mặt dán. Ép chặt và cố định tạm tấm ốp cho đến khi keo đóng rắn.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03. CHỐNG THẤM NGOẠI THẤT -->
+      <section id="ngoai-that" class="solution scroll-mt-40 py-16 lg:py-24">
+        <div class="container grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:gap-16">
+          <div class="reveal relative lg:sticky lg:top-44">
+            <!-- THAY ẢNH THẬT: ảnh trám khe khung cửa, ống xuyên tường ngoại thất -->
+            <img src="https://picsum.photos/seed/ultrasil-sol-exterior/900/700" alt="Chống thấm khe hở ngoại thất (ảnh minh họa)" loading="lazy" class="aspect-[9/7] w-full rounded-3xl object-cover shadow-card">
+            <span class="absolute left-5 top-5 rounded-full bg-white/95 px-4 py-1.5 text-sm font-extrabold text-navy shadow">03 · Chống thấm ngoại thất</span>
+          </div>
+          <div>
+            <p class="reveal text-sm font-bold uppercase tracking-[.18em] text-brand-red">Hạng mục 03</p>
+            <h2 class="reveal mt-2 text-3xl font-extrabold tracking-tight text-navy sm:text-4xl">Chống thấm khe hở ngoại thất</h2>
+            <p class="reveal mt-4 leading-relaxed">Khe giữa khung cửa và tường, lỗ ống kỹ thuật xuyên tường, mối nối máng và mái là những vị trí dễ thấm nước mưa. Giải pháp hiệu quả là <strong class="text-navy">chèn đầy khe bằng keo bọt nở Foam, sau đó phủ kín bề mặt bằng keo Silicone</strong> để chống nước và tia cực tím.</p>
+            <div class="reveal mt-6 grid gap-3 sm:grid-cols-3">
+              <div class="rounded-2xl bg-surface p-4"><span class="grid h-8 w-8 place-items-center rounded-full bg-navy text-xs font-extrabold text-white">1</span><p class="mt-3 text-sm font-bold text-navy">Chèn khe</p><p class="mt-1 text-xs">Bơm Foam lấp 1/3 – 1/2 khe, để keo tự nở đầy.</p></div>
+              <div class="rounded-2xl bg-surface p-4"><span class="grid h-8 w-8 place-items-center rounded-full bg-navy text-xs font-extrabold text-white">2</span><p class="mt-3 text-sm font-bold text-navy">Cắt phẳng</p><p class="mt-1 text-xs">Chờ Foam khô, cắt phần thừa sát mặt tường.</p></div>
+              <div class="rounded-2xl bg-surface p-4"><span class="grid h-8 w-8 place-items-center rounded-full bg-brand-red text-xs font-extrabold text-white">3</span><p class="mt-3 text-sm font-bold text-navy">Phủ Silicone</p><p class="mt-1 text-xs">Trám kín bề mặt để chống nước, chống tia cực tím.</p></div>
+            </div>
+            <p class="reveal mt-7 text-sm font-bold uppercase tracking-wider text-slate-400">Sản phẩm khuyên dùng</p>
+            <div class="reveal mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2" data-recommend="foam-xanh,foam-vang,a500,bond-ngoai-that,sung-foam,sung-silicone"></div>
+            <div class="reveal mt-6 flex gap-3 rounded-2xl border-l-4 border-brand-orange bg-brand-orange/5 p-4 text-sm">
+              <i data-icon="wrench" class="mt-0.5 h-5 w-5 shrink-0 text-brand-orange"></i>
+              <p><strong class="text-navy">Lưu ý cho thợ:</strong> keo Foam không nên để lộ ngoài nắng vì dễ bị lão hóa — luôn phủ Silicone, vữa hoặc sơn bên ngoài. Không bơm quá đầy để tránh cong khung cửa.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04. CHÍT MẠCH GẠCH -->
+      <span id="chong-tham" class="block scroll-mt-40" aria-hidden="true"></span>
+      <section id="chit-mach" class="solution scroll-mt-40 bg-surface py-16 lg:py-24">
+        <div class="container grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:gap-16">
+          <div class="reveal relative lg:order-2 lg:sticky lg:top-44">
+            <!-- THAY ẢNH THẬT: ảnh chít mạch gạch nhà vệ sinh, sàn bếp -->
+            <img src="https://picsum.photos/seed/ultrasil-sol-tiles/900/700" alt="Chít mạch gạch ốp lát (ảnh minh họa)" loading="lazy" class="aspect-[9/7] w-full rounded-3xl object-cover shadow-card">
+            <span class="absolute left-5 top-5 rounded-full bg-white/95 px-4 py-1.5 text-sm font-extrabold text-navy shadow">04 · Chít mạch gạch</span>
+          </div>
+          <div class="lg:order-1">
+            <p class="reveal text-sm font-bold uppercase tracking-[.18em] text-brand-red">Hạng mục 04</p>
+            <h2 class="reveal mt-2 text-3xl font-extrabold tracking-tight text-navy sm:text-4xl">Chít mạch gạch ốp lát</h2>
+            <p class="reveal mt-4 leading-relaxed">Mạch gạch ở nhà vệ sinh, bếp, ban công thường xuyên tiếp xúc nước và dễ bám bẩn, đen mạch. Keo chít mạch giúp lấp kín khe, hạn chế nước thấm xuống lớp dưới và giữ đường mạch sạch đẹp lâu dài.</p>
+            <div class="reveal mt-6 rounded-2xl bg-white p-5 ring-1 ring-slate-200/70">
+              <p class="text-sm font-bold text-navy">Yêu cầu kỹ thuật</p>
+              <ul class="mt-3 grid gap-2 text-sm sm:grid-cols-2">
+                <li class="flex gap-2"><i data-icon="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-red"></i>Lấp kín khe, hạn chế thấm nước</li>
+                <li class="flex gap-2"><i data-icon="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-red"></i>Đường mạch đều, gọn, dễ lau chùi</li>
+                <li class="flex gap-2"><i data-icon="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-red"></i>Thi công nhanh bằng súng chuyên dụng</li>
+                <li class="flex gap-2"><i data-icon="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand-red"></i>Phù hợp sàn, tường khu vực ẩm</li>
+              </ul>
+            </div>
+            <p class="reveal mt-7 text-sm font-bold uppercase tracking-wider text-slate-400">Sản phẩm khuyên dùng</p>
+            <div class="reveal mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2" data-recommend="keo-chit-mach,sung-chit-mach,bo-dung-cu-chit-mach"></div>
+            <div class="reveal mt-6 flex gap-3 rounded-2xl border-l-4 border-brand-orange bg-brand-orange/5 p-4 text-sm">
+              <i data-icon="wrench" class="mt-0.5 h-5 w-5 shrink-0 text-brand-orange"></i>
+              <p><strong class="text-navy">Lưu ý cho thợ:</strong> khe gạch phải sạch và khô hoàn toàn trước khi chít. Lau sạch keo dính trên mặt gạch ngay khi thi công, trước khi keo khô.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =====================================================
+         2. BÀI VIẾT HƯỚNG DẪN CHO THỢ
+         Nội dung bài viết nằm trong assets/js/ung-dung.js (mảng ARTICLES)
+         ===================================================== -->
+    <section id="bai-viet" class="scroll-mt-40 py-20 lg:py-28">
+      <div class="container">
+        <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-2xl">
+            <p class="flex items-center gap-3 text-sm font-bold uppercase tracking-[.18em] text-brand-red"><span class="h-0.5 w-8 bg-brand-red"></span>Góc kỹ thuật</p>
+            <h2 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-navy sm:text-4xl">Hướng dẫn chọn keo đúng chuẩn cho thợ</h2>
+            <p class="mt-3 leading-relaxed">Kinh nghiệm chọn keo, tính lượng keo và thi công đúng kỹ thuật — ngắn gọn, dễ áp dụng ngay tại công trình.</p>
+          </div>
+          <div id="articleFilter" role="group" aria-label="Lọc bài viết" class="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0"></div>
+        </div>
+
+        <div id="featuredArticle" class="mt-10"></div>
+        <div id="articleGrid" class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+    </section>
+
+    <!-- CTA tư vấn -->
+    <section class="pb-16 lg:pb-20">
+      <div class="container">
+        <div class="relative isolate flex flex-col items-start gap-6 overflow-hidden rounded-[2rem] bg-gradient-to-br from-navy-700 to-navy-950 px-6 py-10 text-white sm:px-10 lg:flex-row lg:items-center lg:justify-between lg:px-14">
+          <div class="hero-grid absolute inset-0 -z-10 opacity-[.07]"></div>
+          <div class="absolute -right-16 -top-20 -z-10 h-72 w-72 rounded-full bg-brand-red/30 blur-3xl"></div>
+          <div class="max-w-2xl">
+            <h2 class="text-2xl font-extrabold leading-tight sm:text-3xl">Chưa chắc nên dùng loại keo nào?</h2>
+            <p class="mt-2 text-white/80">Gửi ảnh hạng mục cần thi công qua Zalo — kỹ thuật UltraSil sẽ tư vấn loại keo, màu sắc và số lượng phù hợp.</p>
+          </div>
+          <div class="flex w-full shrink-0 flex-col gap-3 sm:w-auto sm:flex-row">
+            <a href="#" data-zalo target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#0068FF] px-7 py-4 font-semibold hover:bg-[#0054CC]">Tư vấn qua Zalo</a>
+            <a href="#" data-tel class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full bg-brand-red px-7 py-4 font-semibold shadow-cta hover:bg-brand-dark">
+              <i data-icon="phone" class="h-5 w-5"></i><span data-site="phoneDisplay">Hotline</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div data-component="footer"></div>
+
+  <!-- Cửa sổ đọc bài viết -->
+  <dialog id="articleDialog" aria-labelledby="articleTitle" class="article-dialog m-0 h-full max-h-none w-full max-w-none bg-transparent p-0 sm:m-auto sm:h-auto sm:max-h-[90vh] sm:max-w-3xl">
+    <div class="flex h-full flex-col overflow-hidden bg-white sm:h-auto sm:max-h-[90vh] sm:rounded-3xl">
+      <div class="flex items-center justify-between gap-4 border-b border-slate-100 px-5 py-3 sm:px-8">
+        <span id="articleCategory" class="text-xs font-bold uppercase tracking-wider text-brand-red"></span>
+        <button type="button" data-close-article aria-label="Đóng bài viết" class="grid h-10 w-10 place-items-center rounded-xl bg-surface text-navy hover:bg-navy hover:text-white"><i data-icon="close" class="h-5 w-5"></i></button>
+      </div>
+      <div id="articleScroll" class="flex-1 overflow-y-auto px-5 py-6 sm:px-8 sm:py-8">
+        <h2 id="articleTitle" class="text-2xl font-extrabold leading-tight text-navy sm:text-3xl"></h2>
+        <p id="articleMeta" class="mt-2 text-sm text-slate-500"></p>
+        <div id="articleBody" class="article-body mt-6"></div>
+        <div class="mt-8 flex flex-col gap-3 rounded-2xl bg-surface p-5 sm:flex-row sm:items-center sm:justify-between">
+          <p class="text-sm font-semibold text-navy">Cần tư vấn chọn keo cho công trình của bạn?</p>
+          <div class="flex gap-2">
+            <a href="#" data-zalo target="_blank" rel="noopener" class="rounded-full bg-[#0068FF] px-4 py-2.5 text-sm font-semibold text-white">Hỏi qua Zalo</a>
+            <a href="san-pham.html#bang-gia" class="rounded-full bg-navy px-4 py-2.5 text-sm font-semibold text-white">Xem bảng giá</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/ung-dung.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
